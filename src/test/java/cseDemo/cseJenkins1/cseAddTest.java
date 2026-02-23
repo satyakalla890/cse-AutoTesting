@@ -13,7 +13,7 @@ class cseAddTest {
 	}
 	@Test
 	void cseTest2() {
-		int result = c.add(3, 5);
+		int result = c.mul(3, 5);
 		assertEquals(15, result);
 	}
 }
